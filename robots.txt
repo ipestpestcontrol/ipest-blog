@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ipestpestcontrol.github.io/ipest-blog/sitemap.xml
